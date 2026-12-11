@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 11 Dec 2026 04:41:31 +0000
+Description: Ain INDIGO Imager builds (unofficial)
+Label: Ain Imager
+Origin: ain-apt
+Suite: stable
+MD5Sum:
+ 257063419f44583d0f1ccdc56437b2e1             1069 main/binary-amd64/Packages
+ dc7acde065ca4b555cac39474828d534              664 main/binary-amd64/Packages.gz
+ 510d05b1b6685f2dcac7c85ded1df1d3             1069 main/binary-arm64/Packages
+ 937865a207d3b95aed30f23a76746ad3              663 main/binary-arm64/Packages.gz
+SHA1:
+ c377b9ae36915eb65a880ef8be27f4afe201044c             1069 main/binary-amd64/Packages
+ 68cc4c882f5798c4840cead8ba0cf3b20350a414              664 main/binary-amd64/Packages.gz
+ 880864d7fdeeb3fe1adea2c513f57c3a02fe181e             1069 main/binary-arm64/Packages
+ 7a29ffca360e9c206d3cfba625e97a8e338bd63f              663 main/binary-arm64/Packages.gz
+SHA256:
+ f80522d1962cbaf938b9817e25279da38e8071335ca565c393427228c2413ca1             1069 main/binary-amd64/Packages
+ 719fc970674f11590373371a42896577d6ba020f2c89314a11c9e69465961af0              664 main/binary-amd64/Packages.gz
+ 0b9c680d67471dd4d46c6feb0ad720e48f2fcbe99470c7feaa2c1521a3818465             1069 main/binary-arm64/Packages
+ ea9a57bd611149ad1ba9869369967fcd7d511c7db76f190b6d7993697eeeffd1              663 main/binary-arm64/Packages.gz
+SHA512:
+ 423bac6a4c13c8730d9586b009aebe806e70487bbf346ffff460ae3e110f60e580168be30b7c9f324dd85f6e871bd52ee7ace46b66897f0369de19cade14700f             1069 main/binary-amd64/Packages
+ 560168c0bba8758985eee7ecb57eaa7310cc6737b9dd3d8747558b7cc9b1084712099480496d4af51e85fc23ea59f8bc55e39e1686bc3cefe2a748f2fdee9279              664 main/binary-amd64/Packages.gz
+ 14bf88ea7bfb20068c307ac1e8aacf8bdb3226647d4d74b54115b33344dd4da3411a558679d980b79e96bf99fcb7c24d7d47c4c805446d01baf5893f80c80e5c             1069 main/binary-arm64/Packages
+ e6b7609fbb42cd4fa87ed431bb1d5bedd7c01476fa6372daa7b71f802a24115f17665fa5c765a2cbe325af93d13c5afef0d1c1c670bb022ad2d16648dc61b64d              663 main/binary-arm64/Packages.gz
