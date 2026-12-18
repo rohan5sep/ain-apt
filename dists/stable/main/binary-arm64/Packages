@@ -58,3 +58,23 @@ Homepage: https://www.indigo-astronomy.org
 Description: Ain INDIGO Imager
  Ain INDIGO Imager is a program for astrophotography based on indigo framework.
 
+Package: ain-imager-indigo3
+Architecture: arm64
+Version: 3.2-0+skymap4
+Priority: optional
+Section: science
+Maintainer: Rumen Bogdanovski <rumenastro@gmail.com>
+Installed-Size: 46226
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5multimedia5 (>= 5.6.0~beta), libqt5network5 (>= 5.15.1), libqt5widgets5 (>= 5.2.0), libstdc++6 (>= 11), zlib1g (>= 1:1.2.2), qt5-image-formats-plugins, indigo3
+Conflicts: ain-imager
+Replaces: ain-imager
+Filename: pool/main/a/ain-imager-indigo3/ain-imager-indigo3_3.2-0+skymap4_arm64.deb
+Size: 12193196
+MD5sum: dd7a27f3599d78fc0bad4be06de81283
+SHA1: 757582bfb2bccbf0c3f192d24f9f9878cb2d5f6a
+SHA256: ffbe2ef98ec86e6a67764279297e9e0447c6ea82d4f4b8d5d096c2f10afd690d
+SHA512: 1b451ab854963e27fab517f185d7977831298968161010c948f1ffb63326a92abb3fc3f5e8d48fc00864ece5865077f45b70864da7559b4a21c16a6fc89a7220
+Homepage: https://www.indigo-astronomy.org
+Description: Ain INDIGO Imager
+ Ain INDIGO Imager is a program for astrophotography based on indigo framework.
+
