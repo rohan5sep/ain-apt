@@ -78,3 +78,43 @@ Homepage: https://www.indigo-astronomy.org
 Description: Ain INDIGO Imager
  Ain INDIGO Imager is a program for astrophotography based on indigo framework.
 
+Package: ain-imager-indigo3
+Architecture: amd64
+Version: 4.0-0+skymap5
+Priority: optional
+Section: science
+Maintainer: Rumen Bogdanovski <rumenastro@gmail.com>
+Installed-Size: 47228
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5multimedia5 (>= 5.6.0~beta), libqt5network5 (>= 5.15.1), libqt5widgets5 (>= 5.15.1), libstdc++6 (>= 11), zlib1g (>= 1:1.2.2), qt5-image-formats-plugins, indigo3 (>= 3.0-12~ain1)
+Conflicts: ain-imager
+Replaces: ain-imager
+Filename: pool/main/a/ain-imager-indigo3/ain-imager-indigo3_4.0-0+skymap5_amd64.deb
+Size: 13698964
+MD5sum: 40cca07e50f2633d31c430f909d9c8ea
+SHA1: 7611a965f895ffd20eb4ba8dcb238a2454206a3d
+SHA256: 5af2284f59e9e85599387a488fd33e7b0295e0c7d49efa084b7a18a1c0505733
+SHA512: 3a0cdd2c3935162d7daf761bf7c8928c7c7cba35856bf7485f7cc186ffc71ce8cea2448049ed32ccaf2208e3b0738e8fcadb6372edc9c9785abe8f62e810f74e
+Homepage: https://www.indigo-astronomy.org
+Description: Ain INDIGO Imager
+ Ain INDIGO Imager is a program for astrophotography based on indigo framework.
+
+Package: indigo3
+Architecture: amd64
+Version: 3.0-12~ain1
+Priority: optional
+Maintainer: CloudMakers, s. r. o. <indigo@cloudmakers.eu>
+Installed-Size: 2758304
+Provides: indigo, indigo3-solver (= 3.0-12~ain1)
+Depends: indigo-astrometry | astrometry.net, curl, libusb-1.0-0, libgudev-1.0-0, libavahi-compat-libdnssd1
+Conflicts: indigo
+Replaces: fxload,libsbigudrv2,libsbig,libqhy,indi-dsi,indigo-upb,indigo,indigo3-solver
+Filename: pool/main/i/indigo3/indigo3_3.0-12~ain1_amd64.deb
+Size: 74938984
+MD5sum: 9401b533ea89c68dd4e7c90902664e36
+SHA1: a7ec2c31ab0844b13ccf7a937ca02e7b4059b86f
+SHA256: dcbcc9f3e4b11bb5f899d3134918e42047e62f3feb033c569bb6d953011e8c71
+SHA512: 0719bd9307d1e95cf76c24fbbc35e5630da96e3647b9e6e3a36df8293abf7a83841fa4182f47e0dfc66207d008a51dad3d9a9393a0a746f8973bc3ab52e6356d
+Homepage: http://www.indigo-astronomy.org
+Description: INDIGO Framework and drivers
+ INDIGO is a system of standards and frameworks for multiplatform and distributed astronomy software development designed to scale with your needs.
+
